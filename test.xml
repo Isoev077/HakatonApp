@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Objects>
+	<Object>
+		<Name>Школа №45</Name>
+		<Address>ул. Ленина, 10</Address>
+		<Status>В работе</Status>
+		<ControlDate>2026-07-15</ControlDate>
+		<Description>Ремонт кровли</Description>
+	</Object>
+	<Object>
+		<Name>Детский сад "Солнышко"</Name>
+		<Address>ул. Мира, 5</Address>
+		<Status>Завершен</Status>
+		<ControlDate>2026-08-01</ControlDate>
+		<Description>Пожарная безопасность</Description>
+	</Object>
+</Objects>
+		
